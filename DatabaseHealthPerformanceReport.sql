@@ -26,8 +26,8 @@
 --    Uncomment and set the database you want to analyze, or just use the current one.
 ----------------------------------------------------------------------------------------
 
-USE FDB_2025_1;
-GO
+-- USE YourDatabaseNameHere;
+-- GO
 
 SET NOCOUNT ON;
 
